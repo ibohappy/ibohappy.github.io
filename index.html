@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Captain Quack: Sleepy Islands | Offline logic puzzle game</title>
+<meta name="description" content="Guide water, bend light with mirrors, draw the wind. A relaxing offline logic puzzle game with 63 levels and a new puzzle every day. Free on Android.">
+<link rel="canonical" href="https://ibohappy.github.io/">
+<link rel="alternate" hreflang="tr" href="https://ibohappy.github.io/tr/"><link rel="alternate" hreflang="en" href="https://ibohappy.github.io/"><link rel="alternate" hreflang="ar" href="https://ibohappy.github.io/ar/"><link rel="alternate" hreflang="x-default" href="https://ibohappy.github.io/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Captain Quack: Sleepy Islands"><meta property="og:locale" content="en_US">
+<meta property="og:title" content="Captain Quack: Sleepy Islands | Offline logic puzzle game"><meta property="og:description" content="Guide water, bend light with mirrors, draw the wind. A relaxing offline logic puzzle game with 63 levels and a new puzzle every day. Free on Android."><meta property="og:url" content="https://ibohappy.github.io/">
+<meta property="og:image" content="https://ibohappy.github.io/img/card_en.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07364a">
+<link rel="icon" type="image/png" href="img/icon_192.png"><link rel="apple-touch-icon" href="img/icon_192.png">
+<style>
+@font-face{font-family:G;src:url(font/grandstander.woff) format("woff");font-display:swap}
+@font-face{font-family:A;src:url(font/arabic.woff) format("woff");font-display:swap;unicode-range:U+0600-06FF,U+FB50-FDFF,U+FE70-FEFF}
+:root{--deep:#07364a;--sea:#0f6f8c;--foam:#e6f5f4;--paper:#fffaf0;--ink:#12323f;--quiet:#4b6873;--sun:#ffc53d;--line:#cfe3e4}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:18px/1.65 system-ui,"Segoe UI",Roboto,"Noto Sans Arabic",sans-serif;color:var(--ink);background:var(--paper)}
+h1,h2,h3,.button,.lead{font-family:G,A,system-ui,sans-serif;font-weight:800;line-height:1.15;text-wrap:balance}
+h2{font-size:clamp(28px,4.4vw,42px);color:var(--deep);margin-block-end:.7em}
+h3{font-size:24px;color:var(--deep)}
+p{max-width:62ch}
+a{color:#0b6a86}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+header{background:var(--deep);color:#fff;overflow:hidden}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px;padding-block:18px;font-size:16px}
+nav a{color:#cfeaf0;text-decoration:none}nav a:hover,nav a:focus-visible{text-decoration:underline}nav span{margin-inline-start:auto;display:flex;gap:18px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,5vw,72px);align-items:center;padding-block:28px 64px}
+.hero h1{font-size:clamp(38px,6vw,68px)}
+.hero h1 small{display:block;font-size:.62em;color:var(--sun);margin-block-start:.12em}
+.lead{font-size:clamp(21px,2.6vw,28px);margin-block:.9em .7em}
+.hero p:not(.lead){color:#d4e9ed}
+.button{display:inline-block;margin-block-start:28px;padding:15px 30px 17px;border-radius:16px;background:var(--sun);color:#3a2600;font-size:21px;text-decoration:none;box-shadow:0 5px 0 #b27a00}
+.button:hover{background:#ffd268}.button:focus-visible{outline:4px solid #fff;outline-offset:4px}
+.wake{position:relative;aspect-ratio:1/1;border-radius:28px;overflow:hidden;background:#0d5a74}
+.wake img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.wake img+img{animation:wake 3.4s cubic-bezier(.5,0,.2,1) .8s both}
+@keyframes wake{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+section{padding-block:clamp(48px,7vw,88px)}
+.islands{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(36px,5vw,64px) clamp(24px,4vw,48px)}
+.island img{width:100%;height:auto;border-radius:22px;display:block;margin-block-end:20px}
+.island b{display:block;color:#0b6a86;margin-block:.2em .5em;font-size:19px}
+.daily{background:var(--foam)}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:0 32px;border-top:2px solid var(--deep)}
+.facts dt,.facts dd{padding-block:12px;border-bottom:1px solid var(--line)}.facts dt{font-weight:700;color:var(--deep)}
+.asked h3{margin-block:1.5em .35em;font-size:21px}
+.levels{list-style:none;padding:0;columns:2;column-gap:56px}
+.levels li{break-inside:avoid;padding-block:13px;border-bottom:1px solid var(--line)}.levels b{display:block;color:var(--deep)}
+footer{background:var(--deep);color:#cfeaf0;padding-block:34px}footer a{color:#fff}footer p+p{margin-block-start:.4em}
+@media(max-width:900px){.islands{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.levels{columns:1}.facts{grid-template-columns:1fr}.facts dt{border:0;padding-block-end:0}.facts dd{padding-block-start:0}.hero{padding-block-end:44px}}
+@media(max-width:560px){.islands{grid-template-columns:1fr}.island img{max-width:300px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.wake img+img{animation:none;clip-path:inset(0 0 0 50%)}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["VideoGame", "MobileApplication"], "@id": "https://ibohappy.github.io/#game", "name": "Captain Quack: Sleepy Islands", "alternateName": ["Kaptan Vak: Uyuyan Adalar", "القبطان واك: الجزر النائمة"], "description": "Captain Quack: Sleepy Islands is an offline logic puzzle game for Android phones. On five islands you guide water, light, a sled on ice, the wind and the tides to wake up places that have fallen asleep.", "url": "https://ibohappy.github.io/", "image": "https://ibohappy.github.io/img/icon_512.png", "screenshot": ["https://ibohappy.github.io/img/en_1.webp", "https://ibohappy.github.io/img/en_2.webp", "https://ibohappy.github.io/img/en_3.webp", "https://ibohappy.github.io/img/en_4.webp", "https://ibohappy.github.io/img/en_5.webp", "https://ibohappy.github.io/img/en_6.webp"], "applicationCategory": "GameApplication", "applicationSubCategory": "Puzzle", "genre": ["Logic puzzle", "Puzzle"], "gamePlatform": "Android", "operatingSystem": "Android 8.0+", "playMode": "SinglePlayer", "inLanguage": ["tr", "en", "ar"], "isAccessibleForFree": true, "installUrl": "https://play.google.com/store/apps/details?id=com.kaptanvak.uyuyanadalar", "numberOfPlayers": {"@type": "QuantitativeValue", "value": 1}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "IBO STUDIO", "url": "https://ibohappy.github.io"}}, {"@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Can I play it offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. All 63 levels and the daily puzzles are stored on your phone. The internet is only needed for the optional ads."}}, {"@type": "Question", "name": "Does it cost anything?", "acceptedAnswer": {"@type": "Answer", "text": "No. The game is free and has no in-app purchases."}}, {"@type": "Question", "name": "Are there forced ads?", "acceptedAnswer": {"@type": "Answer", "text": "No. An ad only plays when you press its button. In return you get two hints, go on where you slipped up, or win back a star."}}, {"@type": "Question", "name": "What can I do when I'm stuck?", "acceptedAnswer": {"@type": "Answer", "text": "Tap your guide for free advice. If that isn't enough, a hint bottle shows a step that is certainly right. You start with 5 bottles and earn another for every 10 stars. All five islands are open from the start, so you can also sail to a different one."}}, {"@type": "Question", "name": "Do I have to wait for lives?", "acceptedAnswer": {"@type": "Answer", "text": "No. Every level gives you three hearts. When they run out you can start the same level again right away, for free."}}, {"@type": "Question", "name": "Who is it for?", "acceptedAnswer": {"@type": "Answer", "text": "Teens and adults who would rather think than rush. There is no timer."}}]}]}</script>
+</head>
+<body>
+<header><div class="wrap"><nav><a href="hints/">Hints for all 63 levels</a><span><a href="tr/" lang="tr" hreflang="tr">Türkçe</a><a href="ar/" lang="ar" hreflang="ar">العربية</a></span></nav>
+<div class="hero"><div><h1>Captain Quack<small>Sleepy Islands</small></h1><p class="lead">Five islands fell asleep. Think them awake.</p><p>Captain Quack: Sleepy Islands is an offline logic puzzle game for Android phones. On five islands you guide water, light, a sled on ice, the wind and the tides to wake up places that have fallen asleep.</p>
+<a class="button" href="https://play.google.com/store/apps/details?id=com.kaptanvak.uyuyanadalar&amp;hl=en">Open in Google Play</a></div>
+<div class="wake"><img src="img/asleep.webp" width="900" height="900" alt="Mill Village asleep, its colors faded"><img src="img/awake.webp" width="900" height="900" alt="Mill Village awake, water running and wheels turning"></div></div></div></header>
+<main>
+<section><div class="wrap"><h2>Five islands, five kinds of puzzle</h2><div class="islands">
+<article class="island"><img src="img/en_1.webp" width="520" height="924" loading="lazy" alt="Mill Village">
+<h3>Mill Village</h3><b>Water puzzles</b><p>Turn the channels, set the gates, then release the water. Wheels pull ropes and ropes swing bridges, so you have to think three steps ahead before anything flows.</p></article>
+<article class="island"><img src="img/en_2.webp" width="520" height="924" loading="lazy" alt="Lantern Isle">
+<h3>Lantern Isle</h3><b>Light and mirror puzzles</b><p>Bend the beam with mirrors and crystals until every lantern burns in its own color at once. Keep the light away from the sleeping bats.</p></article>
+<article class="island"><img src="img/en_5.webp" width="520" height="924" loading="lazy" alt="Snowdrift Town">
+<h3>Snowdrift Town</h3><b>Sliding puzzles</b><p>The sled only stops when something stops it. Thin ice melts behind you, and snowballs plug the holes.</p></article>
+<article class="island"><img src="img/en_4.webp" width="520" height="924" loading="lazy" alt="Kite Hill">
+<h3>Kite Hill</h3><b>Path-drawing puzzles</b><p>Trace the way of the kite without lifting your finger, past every pinwheel. There is only so much wind.</p></article>
+<article class="island"><img src="img/en_3.webp" width="520" height="924" loading="lazy" alt="Tide Castle">
+<h3>Tide Castle</h3><b>Water level puzzles</b><p>Raise or lower the sea. The captain can&#x27;t climb and can&#x27;t dive, but floating crates carry him one step higher.</p></article>
+<article class="island"><img src="img/en_6.webp" width="520" height="924" loading="lazy" alt="Wandering Isle">
+<h3>Wandering Isle</h3><b>A new puzzle every day</b><p>The Wandering Isle is a turtle with an island on its back, and it brings a different daily puzzle each day. It starts to visit once you finish five levels on any island. Solve the puzzle of the day for the first time and it leaves you a hint. You can send your result to a friend, too.</p></article>
+</div></div></section>
+<section class="daily"><div class="wrap"><h2>The game at a glance</h2><dl class="facts"><dt>Genre</dt><dd>Logic puzzle, brain game</dd><dt>Platform</dt><dd>Android 8.0 or later, 64-bit phones</dd><dt>Price</dt><dd>Free, no in-app purchases</dd><dt>Internet</dt><dd>Not needed</dd><dt>Ads</dt><dd>Only when the player asks for one; the whole game can be finished without any</dd><dt>Content</dt><dd>63 levels and 120 daily puzzles, each checked by a solver</dd><dt>Languages</dt><dd>English, Turkish, Arabic</dd><dt>Age</dt><dd>13 and up</dd></dl></div></section>
+<section class="asked"><div class="wrap"><h2>Questions people ask</h2><h3>Can I play it offline?</h3><p>Yes. All 63 levels and the daily puzzles are stored on your phone. The internet is only needed for the optional ads.</p><h3>Does it cost anything?</h3><p>No. The game is free and has no in-app purchases.</p><h3>Are there forced ads?</h3><p>No. An ad only plays when you press its button. In return you get two hints, go on where you slipped up, or win back a star.</p><h3>What can I do when I&#x27;m stuck?</h3><p>Tap your guide for free advice. If that isn&#x27;t enough, a hint bottle shows a step that is certainly right. You start with 5 bottles and earn another for every 10 stars. All five islands are open from the start, so you can also sail to a different one.</p><h3>Do I have to wait for lives?</h3><p>No. Every level gives you three hearts. When they run out you can start the same level again right away, for free.</p><h3>Who is it for?</h3><p>Teens and adults who would rather think than rush. There is no timer.</p>
+<a class="button" href="https://play.google.com/store/apps/details?id=com.kaptanvak.uyuyanadalar&amp;hl=en">Open in Google Play</a></div></section>
+</main>
+<footer><div class="wrap"><p>Captain Quack: Sleepy Islands · IBO STUDIO</p><p><a href="gizlilik.html#en">Privacy</a> · <a href="mailto:ibohappyapp@gmail.com">Contact</a> · <a href="https://play.google.com/store/apps/details?id=com.kaptanvak.uyuyanadalar">Google Play</a></p></div></footer>
+</body>
+</html>

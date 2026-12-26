@@ -1,0 +1,35 @@
+# Captain Quack: Sleepy Islands
+
+> Captain Quack: Sleepy Islands is an offline logic puzzle game for Android phones. On five islands you guide water, light, a sled on ice, the wind and the tides to wake up places that have fallen asleep.
+
+Also known as Kaptan Vak: Uyuyan Adalar (Turkish) and القبطان واك: الجزر النائمة (Arabic).
+
+## Facts
+
+- Genre: Logic puzzle, brain game
+- Platform: Android 8.0 or later, 64-bit phones
+- Price: Free, no in-app purchases
+- Internet: Not needed
+- Ads: Only when the player asks for one; the whole game can be finished without any
+- Content: 63 levels and 120 daily puzzles, each checked by a solver
+- Languages: English, Turkish, Arabic
+- Age: 13 and up
+- Google Play: https://play.google.com/store/apps/details?id=com.kaptanvak.uyuyanadalar
+
+## Questions
+
+- Can I play it offline? Yes. All 63 levels and the daily puzzles are stored on your phone. The internet is only needed for the optional ads.
+- Does it cost anything? No. The game is free and has no in-app purchases.
+- Are there forced ads? No. An ad only plays when you press its button. In return you get two hints, go on where you slipped up, or win back a star.
+- What can I do when I'm stuck? Tap your guide for free advice. If that isn't enough, a hint bottle shows a step that is certainly right. You start with 5 bottles and earn another for every 10 stars. All five islands are open from the start, so you can also sail to a different one.
+- Do I have to wait for lives? No. Every level gives you three hearts. When they run out you can start the same level again right away, for free.
+- Who is it for? Teens and adults who would rather think than rush. There is no timer.
+
+## Pages
+
+- [Kaptan Vak: Uyuyan Adalar](https://ibohappy.github.io/tr/)
+- [Kaptan Vak ipuçları: 63 bölümün hepsi](https://ibohappy.github.io/tr/ipuclari/)
+- [Captain Quack: Sleepy Islands](https://ibohappy.github.io/)
+- [Captain Quack hints for all 63 levels](https://ibohappy.github.io/hints/)
+- [القبطان واك: الجزر النائمة](https://ibohappy.github.io/ar/)
+- [تلميحات القبطان واك لكل المراحل الـ63](https://ibohappy.github.io/ar/talmihat/)
