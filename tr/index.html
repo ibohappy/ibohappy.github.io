@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kaptan Vak: Uyuyan Adalar | İnternetsiz zeka oyunu</title>
+<meta name="description" content="Suyu yönlendir, ışığı aynalarla bük, rüzgârı çiz. 63 bölümlük, internetsiz oynanan mantık bulmacası. Her gün yeni bir bulmaca, Android için ücretsiz.">
+<link rel="canonical" href="https://ibohappy.github.io/tr/">
+<link rel="alternate" hreflang="tr" href="https://ibohappy.github.io/tr/"><link rel="alternate" hreflang="en" href="https://ibohappy.github.io/"><link rel="alternate" hreflang="ar" href="https://ibohappy.github.io/ar/"><link rel="alternate" hreflang="x-default" href="https://ibohappy.github.io/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Kaptan Vak: Uyuyan Adalar"><meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Kaptan Vak: Uyuyan Adalar | İnternetsiz zeka oyunu"><meta property="og:description" content="Suyu yönlendir, ışığı aynalarla bük, rüzgârı çiz. 63 bölümlük, internetsiz oynanan mantık bulmacası. Her gün yeni bir bulmaca, Android için ücretsiz."><meta property="og:url" content="https://ibohappy.github.io/tr/">
+<meta property="og:image" content="https://ibohappy.github.io/img/card_tr.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07364a">
+<link rel="icon" type="image/png" href="../img/icon_192.png"><link rel="apple-touch-icon" href="../img/icon_192.png">
+<style>
+@font-face{font-family:G;src:url(../font/grandstander.woff) format("woff");font-display:swap}
+@font-face{font-family:A;src:url(../font/arabic.woff) format("woff");font-display:swap;unicode-range:U+0600-06FF,U+FB50-FDFF,U+FE70-FEFF}
+:root{--deep:#07364a;--sea:#0f6f8c;--foam:#e6f5f4;--paper:#fffaf0;--ink:#12323f;--quiet:#4b6873;--sun:#ffc53d;--line:#cfe3e4}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:18px/1.65 system-ui,"Segoe UI",Roboto,"Noto Sans Arabic",sans-serif;color:var(--ink);background:var(--paper)}
+h1,h2,h3,.button,.lead{font-family:G,A,system-ui,sans-serif;font-weight:800;line-height:1.15;text-wrap:balance}
+h2{font-size:clamp(28px,4.4vw,42px);color:var(--deep);margin-block-end:.7em}
+h3{font-size:24px;color:var(--deep)}
+p{max-width:62ch}
+a{color:#0b6a86}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+header{background:var(--deep);color:#fff;overflow:hidden}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px;padding-block:18px;font-size:16px}
+nav a{color:#cfeaf0;text-decoration:none}nav a:hover,nav a:focus-visible{text-decoration:underline}nav span{margin-inline-start:auto;display:flex;gap:18px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,5vw,72px);align-items:center;padding-block:28px 64px}
+.hero h1{font-size:clamp(38px,6vw,68px)}
+.hero h1 small{display:block;font-size:.62em;color:var(--sun);margin-block-start:.12em}
+.lead{font-size:clamp(21px,2.6vw,28px);margin-block:.9em .7em}
+.hero p:not(.lead){color:#d4e9ed}
+.button{display:inline-block;margin-block-start:28px;padding:15px 30px 17px;border-radius:16px;background:var(--sun);color:#3a2600;font-size:21px;text-decoration:none;box-shadow:0 5px 0 #b27a00}
+.button:hover{background:#ffd268}.button:focus-visible{outline:4px solid #fff;outline-offset:4px}
+.wake{position:relative;aspect-ratio:1/1;border-radius:28px;overflow:hidden;background:#0d5a74}
+.wake img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.wake img+img{animation:wake 3.4s cubic-bezier(.5,0,.2,1) .8s both}
+@keyframes wake{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+section{padding-block:clamp(48px,7vw,88px)}
+.islands{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(36px,5vw,64px) clamp(24px,4vw,48px)}
+.island img{width:100%;height:auto;border-radius:22px;display:block;margin-block-end:20px}
+.island b{display:block;color:#0b6a86;margin-block:.2em .5em;font-size:19px}
+.daily{background:var(--foam)}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:0 32px;border-top:2px solid var(--deep)}
+.facts dt,.facts dd{padding-block:12px;border-bottom:1px solid var(--line)}.facts dt{font-weight:700;color:var(--deep)}
+.asked h3{margin-block:1.5em .35em;font-size:21px}
+.levels{list-style:none;padding:0;columns:2;column-gap:56px}
+.levels li{break-inside:avoid;padding-block:13px;border-bottom:1px solid var(--line)}.levels b{display:block;color:var(--deep)}
+footer{background:var(--deep);color:#cfeaf0;padding-block:34px}footer a{color:#fff}footer p+p{margin-block-start:.4em}
+@media(max-width:900px){.islands{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.levels{columns:1}.facts{grid-template-columns:1fr}.facts dt{border:0;padding-block-end:0}.facts dd{padding-block-start:0}.hero{padding-block-end:44px}}
+@media(max-width:560px){.islands{grid-template-columns:1fr}.island img{max-width:300px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.wake img+img{animation:none;clip-path:inset(0 0 0 50%)}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["VideoGame", "MobileApplication"], "@id": "https://ibohappy.github.io/#game", "name": "Kaptan Vak: Uyuyan Adalar", "alternateName": ["Captain Quack: Sleepy Islands", "القبطان واك: الجزر النائمة"], "description": "Kaptan Vak: Uyuyan Adalar, Android telefonlar için internetsiz oynanan bir mantık bulmacası ve zeka oyunudur. Beş adada suyu, ışığı, buzda kayan bir kızağı, rüzgârı ve gelgiti yönlendirip uyuyan yerleri uyandırırsın.", "url": "https://ibohappy.github.io/tr/", "image": "https://ibohappy.github.io/img/icon_512.png", "screenshot": ["https://ibohappy.github.io/img/tr_1.webp", "https://ibohappy.github.io/img/tr_2.webp", "https://ibohappy.github.io/img/tr_3.webp", "https://ibohappy.github.io/img/tr_4.webp", "https://ibohappy.github.io/img/tr_5.webp", "https://ibohappy.github.io/img/tr_6.webp"], "applicationCategory": "GameApplication", "applicationSubCategory": "Puzzle", "genre": ["Logic puzzle", "Puzzle"], "gamePlatform": "Android", "operatingSystem": "Android 8.0+", "playMode": "SinglePlayer", "inLanguage": ["tr", "en", "ar"], "isAccessibleForFree": true, "installUrl": "https://play.google.com/store/apps/details?id=com.kaptanvak.uyuyanadalar", "numberOfPlayers": {"@type": "QuantitativeValue", "value": 1}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "IBO STUDIO", "url": "https://ibohappy.github.io"}}, {"@type": "FAQPage", "inLanguage": "tr", "mainEntity": [{"@type": "Question", "name": "Oyun internetsiz oynanır mı?", "acceptedAnswer": {"@type": "Answer", "text": "Evet. 63 bölümün ve günün bulmacalarının hepsi telefonun içindedir. İnternet yalnızca isteğe bağlı reklamlar için gerekir."}}, {"@type": "Question", "name": "Ücretli mi, içinde satın alma var mı?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Oyun ücretsizdir ve uygulama içi satın alma yoktur."}}, {"@type": "Question", "name": "Zorla reklam çıkar mı?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Reklam yalnızca düğmesine basarsan açılır. Karşılığında iki ipucu, kaldığın yerden sürdürme ya da bir yıldız alırsın."}}, {"@type": "Question", "name": "Bir bölümde takılırsam ne yapabilirim?", "acceptedAnswer": {"@type": "Answer", "text": "Karaktere dokun, bedava öğüt verir. Yetmezse ipucu şişesi kesin doğru bir adım gösterir. Oyun 5 şişeyle başlar, her 10 yıldız bir şişe daha kazandırır. Beş ada da baştan açık olduğu için başka bir adaya da geçebilirsin."}}, {"@type": "Question", "name": "Can dolmasını beklemek gerekir mi?", "acceptedAnswer": {"@type": "Answer", "text": "Hayır. Her bölümde üç kalp vardır; biterse aynı bölüme hemen ve bedava baştan başlarsın."}}, {"@type": "Question", "name": "Kimler için uygun?", "acceptedAnswer": {"@type": "Answer", "text": "Hız değil düşünmek isteyen gençler ve yetişkinler için. Süre sayacı yoktur."}}]}]}</script>
+</head>
+<body>
+<header><div class="wrap"><nav><a href="../tr/ipuclari/">63 bölümün ipuçları</a><span><a href="../" lang="en" hreflang="en">English</a><a href="../ar/" lang="ar" hreflang="ar">العربية</a></span></nav>
+<div class="hero"><div><h1>Kaptan Vak<small>Uyuyan Adalar</small></h1><p class="lead">Beş ada uykuya daldı. Onları düşünerek uyandır.</p><p>Kaptan Vak: Uyuyan Adalar, Android telefonlar için internetsiz oynanan bir mantık bulmacası ve zeka oyunudur. Beş adada suyu, ışığı, buzda kayan bir kızağı, rüzgârı ve gelgiti yönlendirip uyuyan yerleri uyandırırsın.</p>
+<a class="button" href="https://play.google.com/store/apps/details?id=com.kaptanvak.uyuyanadalar&amp;hl=tr">Google Play&#x27;de aç</a></div>
+<div class="wake"><img src="../img/asleep.webp" width="900" height="900" alt="Uyuyan Değirmen Köyü adası, renkleri solmuş"><img src="../img/awake.webp" width="900" height="900" alt="Uyanmış Değirmen Köyü adası, su akıyor ve çarklar dönüyor"></div></div></div></header>
+<main>
+<section><div class="wrap"><h2>Beş ada, beş ayrı bulmaca türü</h2><div class="islands">
+<article class="island"><img src="../img/tr_1.webp" width="520" height="924" loading="lazy" alt="Değirmen Köyü">
+<h3>Değirmen Köyü</h3><b>Su bulmacaları</b><p>Kanalları çevir, kapakları aç, sonra suyu bırak. Çarklar ipleri çeker, ipler köprüleri döndürür: su gelmeden önce üç adım sonrasını düşünmek gerekir.</p></article>
+<article class="island"><img src="../img/tr_2.webp" width="520" height="924" loading="lazy" alt="Fener Adası">
+<h3>Fener Adası</h3><b>Işık ve ayna bulmacaları</b><p>Işığı aynalarla ve kristallerle bük, bütün fenerler aynı anda kendi renginde yansın. Işık uyuyan yarasalara değmesin.</p></article>
+<article class="island"><img src="../img/tr_5.webp" width="520" height="924" loading="lazy" alt="Kar Kasabası">
+<h3>Kar Kasabası</h3><b>Kayan kızak bulmacaları</b><p>Kızak bir engele çarpana kadar durmaz. İnce buz arkandan erir, kar topları delikleri kapatır.</p></article>
+<article class="island"><img src="../img/tr_4.webp" width="520" height="924" loading="lazy" alt="Uçurtma Tepesi">
+<h3>Uçurtma Tepesi</h3><b>Çizgi çizme bulmacaları</b><p>Uçurtmanın yolunu parmağını kaldırmadan çiz, bütün fırıldakların üstünden geçir. Rüzgâr sayılıdır.</p></article>
+<article class="island"><img src="../img/tr_3.webp" width="520" height="924" loading="lazy" alt="Gelgit Kalesi">
+<h3>Gelgit Kalesi</h3><b>Su seviyesi bulmacaları</b><p>Denizi yükselt ya da alçalt. Kaptan tırmanamaz, dalamaz; yüzen sandıklar onu bir kat yukarı taşır.</p></article>
+<article class="island"><img src="../img/tr_6.webp" width="520" height="924" loading="lazy" alt="Gezgin Ada">
+<h3>Gezgin Ada</h3><b>Her gün yeni bir bulmaca</b><p>Gezgin Ada, sırtında adasıyla yüzen bir kaplumbağadır ve her gün başka bir bulmacayla gelir. Bir adada beş bölüm bitirince uğramaya başlar. Günün bulmacasını ilk çözdüğünde bir ipucu bırakır, sonucunu da arkadaşına gönderebilirsin.</p></article>
+</div></div></section>
+<section class="daily"><div class="wrap"><h2>Kısaca oyun</h2><dl class="facts"><dt>Tür</dt><dd>Mantık bulmacası, zeka oyunu</dd><dt>Platform</dt><dd>Android 8.0 ve üstü, 64 bit telefonlar</dd><dt>Fiyat</dt><dd>Ücretsiz, uygulama içi satın alma yok</dd><dt>İnternet</dt><dd>Gerekmez</dd><dt>Reklam</dt><dd>Yalnızca oyuncu isterse; bütün oyun reklamsız bitirilebilir</dd><dt>İçerik</dt><dd>63 bölüm ve 120 günlük bulmaca, hepsi çözücüyle denetlendi</dd><dt>Diller</dt><dd>Türkçe, İngilizce, Arapça</dd><dt>Yaş</dt><dd>13 ve üstü</dd></dl></div></section>
+<section class="asked"><div class="wrap"><h2>Sık sorulanlar</h2><h3>Oyun internetsiz oynanır mı?</h3><p>Evet. 63 bölümün ve günün bulmacalarının hepsi telefonun içindedir. İnternet yalnızca isteğe bağlı reklamlar için gerekir.</p><h3>Ücretli mi, içinde satın alma var mı?</h3><p>Hayır. Oyun ücretsizdir ve uygulama içi satın alma yoktur.</p><h3>Zorla reklam çıkar mı?</h3><p>Hayır. Reklam yalnızca düğmesine basarsan açılır. Karşılığında iki ipucu, kaldığın yerden sürdürme ya da bir yıldız alırsın.</p><h3>Bir bölümde takılırsam ne yapabilirim?</h3><p>Karaktere dokun, bedava öğüt verir. Yetmezse ipucu şişesi kesin doğru bir adım gösterir. Oyun 5 şişeyle başlar, her 10 yıldız bir şişe daha kazandırır. Beş ada da baştan açık olduğu için başka bir adaya da geçebilirsin.</p><h3>Can dolmasını beklemek gerekir mi?</h3><p>Hayır. Her bölümde üç kalp vardır; biterse aynı bölüme hemen ve bedava baştan başlarsın.</p><h3>Kimler için uygun?</h3><p>Hız değil düşünmek isteyen gençler ve yetişkinler için. Süre sayacı yoktur.</p>
+<a class="button" href="https://play.google.com/store/apps/details?id=com.kaptanvak.uyuyanadalar&amp;hl=tr">Google Play&#x27;de aç</a></div></section>
+</main>
+<footer><div class="wrap"><p>Kaptan Vak: Uyuyan Adalar · IBO STUDIO</p><p><a href="../gizlilik.html#tr">Gizlilik</a> · <a href="mailto:ibohappyapp@gmail.com">İletişim</a> · <a href="https://play.google.com/store/apps/details?id=com.kaptanvak.uyuyanadalar">Google Play</a></p></div></footer>
+</body>
+</html>
