@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>القبطان واك: الجزر النائمة | لعبة ذكاء بدون نت</title>
+<meta name="description" content="وجّه الماء واعكس الضوء بالمرايا وارسم الريح. لعبة ألغاز منطقية تعمل بدون نت، فيها 63 مرحلة ولغز جديد كل يوم. مجانية على أندرويد.">
+<link rel="canonical" href="https://ibohappy.github.io/ar/">
+<link rel="alternate" hreflang="tr" href="https://ibohappy.github.io/tr/"><link rel="alternate" hreflang="en" href="https://ibohappy.github.io/"><link rel="alternate" hreflang="ar" href="https://ibohappy.github.io/ar/"><link rel="alternate" hreflang="x-default" href="https://ibohappy.github.io/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="القبطان واك: الجزر النائمة"><meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="القبطان واك: الجزر النائمة | لعبة ذكاء بدون نت"><meta property="og:description" content="وجّه الماء واعكس الضوء بالمرايا وارسم الريح. لعبة ألغاز منطقية تعمل بدون نت، فيها 63 مرحلة ولغز جديد كل يوم. مجانية على أندرويد."><meta property="og:url" content="https://ibohappy.github.io/ar/">
+<meta property="og:image" content="https://ibohappy.github.io/img/card_ar.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#07364a">
+<link rel="icon" type="image/png" href="../img/icon_192.png"><link rel="apple-touch-icon" href="../img/icon_192.png">
+<style>
+@font-face{font-family:G;src:url(../font/grandstander.woff) format("woff");font-display:swap}
+@font-face{font-family:A;src:url(../font/arabic.woff) format("woff");font-display:swap;unicode-range:U+0600-06FF,U+FB50-FDFF,U+FE70-FEFF}
+:root{--deep:#07364a;--sea:#0f6f8c;--foam:#e6f5f4;--paper:#fffaf0;--ink:#12323f;--quiet:#4b6873;--sun:#ffc53d;--line:#cfe3e4}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:18px/1.65 system-ui,"Segoe UI",Roboto,"Noto Sans Arabic",sans-serif;color:var(--ink);background:var(--paper)}
+h1,h2,h3,.button,.lead{font-family:G,A,system-ui,sans-serif;font-weight:800;line-height:1.15;text-wrap:balance}
+h2{font-size:clamp(28px,4.4vw,42px);color:var(--deep);margin-block-end:.7em}
+h3{font-size:24px;color:var(--deep)}
+p{max-width:62ch}
+a{color:#0b6a86}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+header{background:var(--deep);color:#fff;overflow:hidden}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px;padding-block:18px;font-size:16px}
+nav a{color:#cfeaf0;text-decoration:none}nav a:hover,nav a:focus-visible{text-decoration:underline}nav span{margin-inline-start:auto;display:flex;gap:18px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,5vw,72px);align-items:center;padding-block:28px 64px}
+.hero h1{font-size:clamp(38px,6vw,68px)}
+.hero h1 small{display:block;font-size:.62em;color:var(--sun);margin-block-start:.12em}
+.lead{font-size:clamp(21px,2.6vw,28px);margin-block:.9em .7em}
+.hero p:not(.lead){color:#d4e9ed}
+.button{display:inline-block;margin-block-start:28px;padding:15px 30px 17px;border-radius:16px;background:var(--sun);color:#3a2600;font-size:21px;text-decoration:none;box-shadow:0 5px 0 #b27a00}
+.button:hover{background:#ffd268}.button:focus-visible{outline:4px solid #fff;outline-offset:4px}
+.wake{position:relative;aspect-ratio:1/1;border-radius:28px;overflow:hidden;background:#0d5a74}
+.wake img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.wake img+img{animation:wake 3.4s cubic-bezier(.5,0,.2,1) .8s both}
+@keyframes wake{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+section{padding-block:clamp(48px,7vw,88px)}
+.islands{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(36px,5vw,64px) clamp(24px,4vw,48px)}
+.island img{width:100%;height:auto;border-radius:22px;display:block;margin-block-end:20px}
+.island b{display:block;color:#0b6a86;margin-block:.2em .5em;font-size:19px}
+.daily{background:var(--foam)}
+.facts{display:grid;grid-template-columns:max-content 1fr;gap:0 32px;border-top:2px solid var(--deep)}
+.facts dt,.facts dd{padding-block:12px;border-bottom:1px solid var(--line)}.facts dt{font-weight:700;color:var(--deep)}
+.asked h3{margin-block:1.5em .35em;font-size:21px}
+.levels{list-style:none;padding:0;columns:2;column-gap:56px}
+.levels li{break-inside:avoid;padding-block:13px;border-bottom:1px solid var(--line)}.levels b{display:block;color:var(--deep)}
+footer{background:var(--deep);color:#cfeaf0;padding-block:34px}footer a{color:#fff}footer p+p{margin-block-start:.4em}
+@media(max-width:900px){.islands{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.levels{columns:1}.facts{grid-template-columns:1fr}.facts dt{border:0;padding-block-end:0}.facts dd{padding-block-start:0}.hero{padding-block-end:44px}}
+@media(max-width:560px){.islands{grid-template-columns:1fr}.island img{max-width:300px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.wake img+img{animation:none;clip-path:inset(0 0 0 50%)}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["VideoGame", "MobileApplication"], "@id": "https://ibohappy.github.io/#game", "name": "القبطان واك: الجزر النائمة", "alternateName": ["Kaptan Vak: Uyuyan Adalar", "Captain Quack: Sleepy Islands"], "description": "القبطان واك: الجزر النائمة لعبة ذكاء وألغاز منطقية لهواتف أندرويد تعمل بدون نت. في خمس جزر توجّه الماء والضوء والزلاجة على الجليد والريح والمد لتوقظ أماكن غلبها النوم.", "url": "https://ibohappy.github.io/ar/", "image": "https://ibohappy.github.io/img/icon_512.png", "screenshot": ["https://ibohappy.github.io/img/ar_1.webp", "https://ibohappy.github.io/img/ar_2.webp", "https://ibohappy.github.io/img/ar_3.webp", "https://ibohappy.github.io/img/ar_4.webp", "https://ibohappy.github.io/img/ar_5.webp", "https://ibohappy.github.io/img/ar_6.webp"], "applicationCategory": "GameApplication", "applicationSubCategory": "Puzzle", "genre": ["Logic puzzle", "Puzzle"], "gamePlatform": "Android", "operatingSystem": "Android 8.0+", "playMode": "SinglePlayer", "inLanguage": ["tr", "en", "ar"], "isAccessibleForFree": true, "installUrl": "https://play.google.com/store/apps/details?id=com.kaptanvak.uyuyanadalar", "numberOfPlayers": {"@type": "QuantitativeValue", "value": 1}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "IBO STUDIO", "url": "https://ibohappy.github.io"}}, {"@type": "FAQPage", "inLanguage": "ar", "mainEntity": [{"@type": "Question", "name": "هل تعمل اللعبة بدون إنترنت؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم. كل المراحل الـ63 والألغاز اليومية محفوظة في هاتفك. الإنترنت لازم للإعلانات الاختيارية فقط."}}, {"@type": "Question", "name": "هل اللعبة مدفوعة أو فيها مشتريات؟", "acceptedAnswer": {"@type": "Answer", "text": "لا. اللعبة مجانية وليس فيها عمليات شراء."}}, {"@type": "Question", "name": "هل تظهر إعلانات إجبارية؟", "acceptedAnswer": {"@type": "Answer", "text": "لا. لا يعمل الإعلان إلا إذا ضغطت زره. وفي المقابل تحصل على تلميحين، أو تتابع من حيث توقفت، أو تستعيد نجمة."}}, {"@type": "Question", "name": "ماذا أفعل إذا توقفت في مرحلة؟", "acceptedAnswer": {"@type": "Answer", "text": "المس بطل الجزيرة ليعطيك نصيحة مجانية. وإن لم تكف فزجاجة التلميح تعرض خطوة صحيحة دائما. تبدأ اللعبة ومعك 5 زجاجات، وتكسب زجاجة أخرى مع كل 10 نجوم. والجزر الخمس مفتوحة من البداية، فيمكنك الانتقال إلى جزيرة أخرى."}}, {"@type": "Question", "name": "هل يجب أن أنتظر لاستعادة المحاولات؟", "acceptedAnswer": {"@type": "Answer", "text": "لا. في كل مرحلة ثلاثة قلوب، وإذا نفدت تبدأ المرحلة نفسها من جديد فورا ومجانا."}}, {"@type": "Question", "name": "لمن تناسب اللعبة؟", "acceptedAnswer": {"@type": "Answer", "text": "للشباب والكبار الذين يحبون التفكير أكثر من السرعة. لا يوجد عداد للوقت."}}]}]}</script>
+</head>
+<body>
+<header><div class="wrap"><nav><a href="../ar/talmihat/">تلميحات المراحل الـ63</a><span><a href="../tr/" lang="tr" hreflang="tr">Türkçe</a><a href="../" lang="en" hreflang="en">English</a></span></nav>
+<div class="hero"><div><h1>القبطان واك<small>الجزر النائمة</small></h1><p class="lead">نامت خمس جزر. أيقظها بالتفكير.</p><p>القبطان واك: الجزر النائمة لعبة ذكاء وألغاز منطقية لهواتف أندرويد تعمل بدون نت. في خمس جزر توجّه الماء والضوء والزلاجة على الجليد والريح والمد لتوقظ أماكن غلبها النوم.</p>
+<a class="button" href="https://play.google.com/store/apps/details?id=com.kaptanvak.uyuyanadalar&amp;hl=ar">افتحها في Google Play</a></div>
+<div class="wake"><img src="../img/asleep.webp" width="900" height="900" alt="قرية الطاحونة نائمة وقد بهتت ألوانها"><img src="../img/awake.webp" width="900" height="900" alt="قرية الطاحونة مستيقظة والماء يجري والعجلات تدور"></div></div></div></header>
+<main>
+<section><div class="wrap"><h2>خمس جزر وخمسة أنواع من الألغاز</h2><div class="islands">
+<article class="island"><img src="../img/ar_1.webp" width="520" height="924" loading="lazy" alt="قرية الطاحونة">
+<h3>قرية الطاحونة</h3><b>ألغاز الماء</b><p>أدر القنوات واضبط البوابات ثم أطلق الماء. العجلات تشد الحبال والحبال تدير الجسور، ففكر ثلاث خطوات إلى الأمام قبل أن يجري الماء.</p></article>
+<article class="island"><img src="../img/ar_2.webp" width="520" height="924" loading="lazy" alt="جزيرة الفوانيس">
+<h3>جزيرة الفوانيس</h3><b>ألغاز الضوء والمرايا</b><p>اعكس الضوء بالمرايا والبلورات حتى تضيء كل الفوانيس معا، كل فانوس بلونه، ولا تدع الضوء يلمس الخفافيش النائمة.</p></article>
+<article class="island"><img src="../img/ar_5.webp" width="520" height="924" loading="lazy" alt="بلدة الثلج">
+<h3>بلدة الثلج</h3><b>ألغاز الانزلاق</b><p>لا تتوقف الزلاجة إلا إذا أوقفها شيء. الجليد الرقيق يذوب خلفك، وكرات الثلج تسد الحفر.</p></article>
+<article class="island"><img src="../img/ar_4.webp" width="520" height="924" loading="lazy" alt="تل الطائرات الورقية">
+<h3>تل الطائرات الورقية</h3><b>ألغاز رسم الطريق</b><p>ارسم طريق الطائرة الورقية دون أن ترفع إصبعك، ومرّ بكل المراوح. الريح محدودة.</p></article>
+<article class="island"><img src="../img/ar_3.webp" width="520" height="924" loading="lazy" alt="قلعة المد والجزر">
+<h3>قلعة المد والجزر</h3><b>ألغاز مستوى الماء</b><p>ارفع البحر أو اخفضه. القبطان لا يتسلق ولا يغوص، لكن الصناديق العائمة ترفعه درجة إلى أعلى.</p></article>
+<article class="island"><img src="../img/ar_6.webp" width="520" height="924" loading="lazy" alt="الجزيرة الجوالة">
+<h3>الجزيرة الجوالة</h3><b>لغز جديد كل يوم</b><p>الجزيرة الجوالة سلحفاة تحمل جزيرة على ظهرها، وتأتي كل يوم بلغز مختلف. تبدأ زياراتها بعد أن تكمل خمس مراحل في أي جزيرة. عندما تحل لغز اليوم أول مرة تترك لك تلميحا، ويمكنك أن ترسل نتيجتك إلى صديق.</p></article>
+</div></div></section>
+<section class="daily"><div class="wrap"><h2>اللعبة باختصار</h2><dl class="facts"><dt>النوع</dt><dd>ألغاز منطقية، لعبة ذكاء</dd><dt>المنصة</dt><dd>أندرويد 8.0 أو أحدث، هواتف 64 بت</dd><dt>السعر</dt><dd>مجانية وبلا مشتريات داخلها</dd><dt>الإنترنت</dt><dd>لا تحتاج إليه</dd><dt>الإعلانات</dt><dd>فقط عندما يطلبها اللاعب، ويمكن إنهاء اللعبة كلها بلا إعلان</dd><dt>المحتوى</dt><dd>63 مرحلة و120 لغزا يوميا، تحققنا من حلولها جميعا</dd><dt>اللغات</dt><dd>العربية والإنجليزية والتركية</dd><dt>العمر</dt><dd>13 عاما فأكثر</dd></dl></div></section>
+<section class="asked"><div class="wrap"><h2>أسئلة شائعة</h2><h3>هل تعمل اللعبة بدون إنترنت؟</h3><p>نعم. كل المراحل الـ63 والألغاز اليومية محفوظة في هاتفك. الإنترنت لازم للإعلانات الاختيارية فقط.</p><h3>هل اللعبة مدفوعة أو فيها مشتريات؟</h3><p>لا. اللعبة مجانية وليس فيها عمليات شراء.</p><h3>هل تظهر إعلانات إجبارية؟</h3><p>لا. لا يعمل الإعلان إلا إذا ضغطت زره. وفي المقابل تحصل على تلميحين، أو تتابع من حيث توقفت، أو تستعيد نجمة.</p><h3>ماذا أفعل إذا توقفت في مرحلة؟</h3><p>المس بطل الجزيرة ليعطيك نصيحة مجانية. وإن لم تكف فزجاجة التلميح تعرض خطوة صحيحة دائما. تبدأ اللعبة ومعك 5 زجاجات، وتكسب زجاجة أخرى مع كل 10 نجوم. والجزر الخمس مفتوحة من البداية، فيمكنك الانتقال إلى جزيرة أخرى.</p><h3>هل يجب أن أنتظر لاستعادة المحاولات؟</h3><p>لا. في كل مرحلة ثلاثة قلوب، وإذا نفدت تبدأ المرحلة نفسها من جديد فورا ومجانا.</p><h3>لمن تناسب اللعبة؟</h3><p>للشباب والكبار الذين يحبون التفكير أكثر من السرعة. لا يوجد عداد للوقت.</p>
+<a class="button" href="https://play.google.com/store/apps/details?id=com.kaptanvak.uyuyanadalar&amp;hl=ar">افتحها في Google Play</a></div></section>
+</main>
+<footer><div class="wrap"><p>القبطان واك: الجزر النائمة · IBO STUDIO</p><p><a href="../gizlilik.html#ar">الخصوصية</a> · <a href="mailto:ibohappyapp@gmail.com">التواصل</a> · <a href="https://play.google.com/store/apps/details?id=com.kaptanvak.uyuyanadalar">Google Play</a></p></div></footer>
+</body>
+</html>
